@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Social Media Carbon Emissions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Guess the Social Media Carbon Emissions!</h1>
+        <p>How aware are you of your digital carbon footprint?</p>
+
+        <div class="game-card">
+            <h2 id="activity-question">How many grams of CO2 are generated from 1 hour of Instagram scrolling?</h2>
+            <input type="number" id="user-guess" placeholder="Enter your guess (grams of CO2)">
+            <button id="check-button">Guess!</button>
+            <button id="next-button" style="display: none;">Next Question</button>
+            <p id="message"></p>
+            <p id="correct-answer" style="display: none;"></p>
+            <p id="explanation" style="display: none;"></p>
+        </div>
+
+        <div class="score-card">
+            <h3>Your Score: <span id="score">0</span></h3>
+            <p>Total Guesses: <span id="total-guesses">0</span></p>
+            <p>Correct Guesses: <span id="correct-guesses">0</span></p>
+        </div>
+
+        <div class="footer">
+            <p>Carbon emission data sources can vary depending on research and methodology.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
